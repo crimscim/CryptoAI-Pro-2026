@@ -1,0 +1,4 @@
+ccxt
+openai
+pandas
+streamlit  # For beautiful dashboard
